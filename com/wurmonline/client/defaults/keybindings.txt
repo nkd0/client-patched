@@ -1,0 +1,97 @@
+// Default movement keys. Allows both WASD and arrow key movement
+// You can bind these keys to any KeyEvent.VK_* key
+// (see http://java.sun.com/j2se/1.5.0/docs/api/java/awt/event/KeyEvent.html)
+
+bind w move_forward
+bind s move_back
+bind a move_left
+bind d move_right
+bind q turn_left
+bind e turn_right
+bind x autorun
+bind z TOGGLE_CLIMB
+
+bind up move_forward
+bind down move_back
+bind left turn_left
+bind right turn_right
+
+bind page_up turn_up
+bind page_down turn_down
+bind insert strafe
+
+// Stance selects
+bind Numpad1 AIM_LOWER_LEFT
+bind Numpad2 AIM_LOWER_MIDDLE
+bind Numpad3 AIM_LOWER_RIGHT
+bind Numpad4 AIM_LEFT
+bind Numpad5 AIM_MIDDLE
+bind Numpad6 AIM_RIGHT
+bind Numpad7 AIM_UPPER_LEFT
+bind Numpad8 AIM_UPPER_MIDDLE
+bind Numpad9 AIM_UPPER_RIGHT
+bind Numpad0 FOCUS
+bind Decimal SHIELD_BASH
+bind Divide DEFEND_LEFT
+bind Multiply DEFEND_UPPER
+bind Subtract DEFEND_LOWER
+bind Add DEFEND_RIGHT
+
+// Window toggles
+bind ESCAPE STOP_OR_MAIN_MENU
+bind i "toggle inventory"
+bind c TOGGLE_CHARACTER
+bind p TOGGLE_CHARACTER
+bind b TOGGLE_CRAFTING
+bind n TOGGLE_CRAFTING_RECIPES
+bind m TOGGLE_MAP
+bind h "toggle wikisearch"
+bind o main_menu
+bind j "toggle journal"
+bind k "toggle skills"
+bind F1 "toggle console"
+bind F2 "toggle skills"
+bind F3 "toggle inventory"
+bind F4 "toggle stats"
+
+// Other function keys
+bind F5 "say /sleep"
+bind F6 "say /time"
+bind F7 "say /mission"
+bind F8 "say /fl"
+bind F9 "toggle character"
+bind f10 "toggle gui"
+bind f11 "screenshot"
+bind f12 "quit"
+
+// Toolbelt
+bind 1 select_button_1
+bind 2 select_button_2
+bind 3 select_button_3
+bind 4 select_button_4
+bind 5 select_button_5
+bind 6 select_button_6
+bind 7 select_button_7
+bind 8 select_button_8
+
+bind ctrl-1 activate_tool1
+bind ctrl-2 activate_tool2
+bind ctrl-3 activate_tool3
+bind ctrl-4 activate_tool4
+bind ctrl-5 activate_tool5
+bind ctrl-6 activate_tool6
+bind ctrl-7 activate_tool7
+bind ctrl-8 activate_tool8
+bind ctrl-9 activate_tool9
+bind ctrl-0 activate_tool10
+
+// Tab nav
+bind tab next_tab
+bind shift-tab previous_tab
+bind ctrl-tab next_window
+bind ctrl-shift-tab previous_window
+
+// Misc keys
+bind enter toggle_chat
+bind t toggle_chat
+bind v center_view

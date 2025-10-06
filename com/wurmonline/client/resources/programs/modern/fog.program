@@ -1,0 +1,2 @@
+vertexshader shader.fog.vertex
+pixelshader shader.fog.fragment

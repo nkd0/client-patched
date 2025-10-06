@@ -1,0 +1,2 @@
+vertexshader shader.itemplacer.vertex
+pixelshader shader.itemplacer.fragment

@@ -1,0 +1,313 @@
+### Fallback related
+
+img 				= res/missingimage.gif
+sound 				= res/missingsound.ogg
+model 				= res/missingmodel/missingmodelbag.dae
+
+### Startup stuff
+
+img.startup.splash      = startup/startupscreen.jpg
+img.startup.logo        = startup/wurm_logo.png
+
+### Misc
+
+# Unused, for FramePostProcessing
+img.fx.grain			= grain.png
+# Unused, for FireEffect
+img.fx.displace			= displace.png
+
+# Cave noise
+img.texture.cave.noise		= cavenoise.png
+# Painting stuff
+img.texture.paint		= paint.png
+# Binoculars
+img.effect.scratch		= scratch.png
+# Tree shadow (generic)
+img.shadow.tree			= treeshadow.png
+
+# Fonts
+
+font.sign	= CryUncial.ttf
+
+
+# For shaders
+img.bumpmap.wave		= waterbump.png
+img.bumpmap.cave		= cavebump.png
+program.water           = programs/water.program
+shader.water.vertex     = programs/water.vertex.shader
+shader.water.fragment   = programs/water.fragment.shader
+
+shader.rare.vertex		 = programs/rare.vertex.glsl
+shader.rare.fragment	 = programs/rare.fragment.glsl
+shader.supreme.fragment	 = programs/supreme.fragment.glsl
+shader.fantastic.fragment	= programs/fantastic.fragment.glsl
+
+program.white            = programs/white.program
+shader.white.vertex      = programs/white.vertex.shader
+shader.white.fragment    = programs/white.fragment.shader
+
+program.tex0             = programs/tex0.program
+shader.tex0.vertex       = programs/tex0.vertex.shader
+
+program.static_solid        = programs/static_solid.program
+program.static_tex0_nolight = programs/static_tex0_nolight.program
+
+shader.vegetation.vertex    = programs/vegetation.vertex.shader
+program.vegetation          = programs/vegetation.program
+
+shader.vsm.vertex = programs/vsm.vertex.shader
+shader.vsm_skin.vertex = programs/vsm_skin.vertex.shader
+shader.vsm.fragment = programs/vsm.fragment.shader
+program.vsm = programs/vsm.program
+program.vsm_skin = programs/vsm_skin.program
+
+shader.vsm_alphatest.vertex = programs/vsm_alphatest.vertex.shader
+shader.vsm_skin_alphatest.vertex = programs/vsm_skin_alphatest.vertex.shader
+shader.vsm_alphatest.fragment = programs/vsm_alphatest.fragment.shader
+program.vsm_alphatest = programs/vsm_alphatest.program
+program.vsm_skin_alphatest = programs/vsm_skin_alphatest.program
+
+shader.blur.vertex = programs/blur.vertex.shader
+shader.blur.fragment = programs/blur.fragment.shader
+program.blur = programs/blur.program
+
+shader.drumroll.fragment = programs/drumroll.fragment.shader
+program.drumroll = programs/drumroll.program
+
+shader.fxaa.vertex = programs/fxaa.vertex.shader
+shader.fxaa.fragment = programs/fxaa.fragment.shader
+program.fxaa = programs/fxaa.program
+
+shader.bloom.vertex = programs/bloom.vertex.shader
+shader.bloom.fragment = programs/bloom.fragment.shader
+program.bloom = programs/bloom.program
+
+material.gaussblur = materials/modern/gaussblur.material
+shader.gaussBlur.vertex = programs/gaussBlur.vertex.shader
+shader.gaussBlur.fragment = programs/gaussBlur.fragment.shader
+program.gaussBlur = programs/gaussBlur.program
+
+shader.vignette.vertex = programs/vignette.vertex.shader
+shader.vignette.fragment = programs/vignette.fragment.shader
+program.vignette = programs/vignette.program
+
+shader.ssao.vertex = programs/ssao.vertex.shader
+shader.ssao.fragment = programs/ssao.fragment.shader
+program.ssao = programs/ssao.program
+
+shader.rain.vertex = programs/rain.vertex.shader
+shader.rain.fragment = programs/rain.fragment.shader
+program.rain = programs/rain.program
+
+material.rain.modern = materials/modern/rain.material
+program.rain.modern = programs/modern/rain.program
+shader.rain.modern.vertex = programs/modern/rain.vertex.shader
+shader.rain.modern.fragment = programs/modern/rain.fragment.shader
+
+shader.skinColor.vertex = programs/skinColor.vertex.shader
+shader.skinColor.fragment = programs/skinColor.fragment.shader
+program.skinColor = programs/skinColor.program
+
+shader.tileblend.vertex = programs/tileblend.vertex.shader
+shader.tileblend.fragment = programs/tileblend.fragment.shader
+program.tileblend = programs/tileblend.program
+
+shader.tile.vertex = programs/tile.vertex.shader
+shader.tile.fragment = programs/tile.fragment.shader
+program.tile = programs/tile.program
+
+shader.itemplacer.vertex = programs/itemplacer.vertex.shader
+shader.itemplacer.fragment = programs/itemplacer.fragment.shader
+program.itemplacer = programs/itemplacer.program
+
+program.caveocclusion = programs/caveocclusion.program
+shader.caveocclusion.vertex = programs/caveocclusion.vertex.shader
+shader.caveocclusion.fragment = programs/caveocclusion.fragment.shader
+
+shader.skin_tex0_light.vertex     = programs/skin_tex0_light.vertex.shader
+shader.skin_tex0_light.multipass.vertex     = programs/skin_tex0_light.multipass.vertex.shader
+
+shader.skin_solid.vertex            = programs/skin_solid.vertex.shader
+
+program.skin_tex0_light           = programs/skin_tex0_light.program
+program.skin_tex0_light.multipass           = programs/skin_tex0_light.multipass.program
+program.skin_tex0_rare_light      = programs/skin_tex0_rare_light.program
+
+program.skin_solid                  = programs/skin_solid.program
+program.skin_tex0_nolight           = programs/skin_tex0_nolight.program
+
+shader.static_tex0_light.vertex     = programs/static_tex0_light.vertex.shader
+shader.static_tex0_light.multipass.vertex   = programs/static_tex0_light.multipass.vertex.shader
+
+shader.tex0_light.fragment          = programs/tex0_light.fragment.shader
+
+shader.tex0_light.multipass.fragment  = programs/tex0_light.multipass.fragment.shader
+
+shader.tex0+light+rarity_light.fragment   = programs/tex0+light+rarity_light.fragment.shader
+
+program.static.tex0_light           = programs/static_tex0_light.program
+
+program.static_tex0_light.multipass         = programs/static_tex0_light.multipass.program
+
+program.static_tex0_rare_light    = programs/static_tex0_rare_light.program
+
+shader.static_solid.vertex            = programs/static_solid.vertex.shader
+
+shader.tex0.fragment                = programs/tex0.fragment.shader
+shader.tex0+col.fragment            = programs/tex0+col.fragment.shader
+shader.col.fragment                 = programs/col.fragment.shader
+
+shader.terrain_light.vertex       = programs/terrain_light.vertex.shader
+shader.terrain_light.fragment     = programs/terrain_light.fragment.shader
+
+shader.terrain_light.multipass.vertex       = programs/terrain_light.multipass.vertex.shader
+shader.terrain_light.multipass.fragment     = programs/terrain_light.multipass.fragment.shader
+
+program.terrain_light             = programs/terrain_light.program
+
+program.terrain_light.multipass             = programs/terrain_light.multipass.program
+
+shader.grass.fragment               = programs/grass.fragment.shader
+shader.grass.multipass.fragment     = programs/grass.multipass.fragment.shader
+
+shader.grass_light.vertex         = programs/grass_light.vertex.shader
+
+shader.grass_light.multipass.vertex         = programs/grass_light.multipass.vertex.shader
+
+program.grass_light               = programs/grass_light.program
+program.grass_light.multipass     = programs/grass_light.multipass.program
+
+program.masked.nolight              = programs/static_masked_nolight.program
+program.masked                      = programs/static_masked.program
+program.masked_rare                 = programs/static_masked_rare.program
+program.masked.multipass            = programs/static_masked.multipass.program
+program.skin_masked                 = programs/skin_masked.program
+program.skin_masked.multipass       = programs/skin_masked.multipass.program
+program.skin_masked_rare            = programs/skin_masked_rare.program
+
+
+shader.masked_nolight.fragment        = programs/masked_nolight.fragment.shader
+shader.masked.fragment        = programs/masked.fragment.shader
+shader.masked_rare.fragment        = programs/masked_rare.fragment.shader
+shader.masked.multipass.fragment   = programs/masked.multipass.fragment.shader
+# OpenGL 3.3 pipeline
+material.gbuffer.static = materials/modern/gbuffer.static.material
+material.gbuffer.skin = materials/modern/gbuffer.skin.material
+material.gbuffer.terrain = materials/modern/gbuffer.terrain.material
+material.gbuffer.mask = materials/modern/gbuffer.mask.material
+material.gbuffer.skin_mask = materials/modern/gbuffer.skin_mask.material
+material.gbuffer.grass = materials/modern/gbuffer.grass.material
+
+program.static_gbuffer = programs/modern/static_gbuffer.program
+shader.static_gbuffer.fragment = programs/modern/static_gbuffer.fragment.shader
+shader.static_gbuffer.vertex = programs/modern/static_gbuffer.vertex.shader
+
+program.skin_gbuffer = programs/modern/skin_gbuffer.program
+shader.skin_gbuffer.vertex = programs/modern/skin_gbuffer.vertex.shader
+
+program.terrain_gbuffer = programs/modern/terrain_gbuffer.program
+shader.terrain_gbuffer.fragment = programs/modern/terrain_gbuffer.fragment.shader
+shader.terrain_gbuffer.vertex = programs/modern/terrain_gbuffer.vertex.shader
+
+program.skin_mask_gbuffer = programs/modern/skin_mask_gbuffer.program
+program.mask_gbuffer = programs/modern/mask_gbuffer.program
+shader.mask_gbuffer.vertex = programs/modern/mask_gbuffer.vertex.shader
+shader.mask_gbuffer.fragment = programs/modern/mask_gbuffer.fragment.shader
+
+program.grass_gbuffer = programs/modern/grass_gbuffer.program
+shader.grass_gbuffer.fragment = programs/modern/grass_gbuffer.fragment.shader
+shader.grass_gbuffer.vertex = programs/modern/grass_gbuffer.vertex.shader
+
+program.dirlight = programs/modern/dirlight.program
+shader.dirlight.fragment = programs/modern/dirlight.fragment.shader
+shader.dirlight.vertex = programs/modern/dirlight.vertex.shader
+
+program.pointlight = programs/modern/pointlight.program
+shader.pointlight.fragment = programs/modern/pointlight.fragment.shader
+shader.pointlight.vertex = programs/modern/pointlight.vertex.shader
+
+program.fog = programs/modern/fog.program
+shader.fog.fragment = programs/modern/fog.fragment.shader
+shader.fog.vertex = programs/modern/fog.vertex.shader
+
+
+material.dirlight             = materials/modern/dirlight.material
+material.pointlight           = materials/modern/pointlight.material
+
+material.ocean.modern         = materials/modern/ocean.material
+program.ocean.modern          = programs/modern/ocean.program
+shader.ocean.modern.fragment  = programs/modern/ocean.fragment.shader
+shader.ocean.modern.vertex    = programs/modern/ocean.vertex.shader
+
+material.ocean                = materials/ocean.material
+program.ocean                 = programs/ocean.program
+shader.ocean.fragment         = programs/ocean.fragment.shader
+shader.ocean.vertex           = programs/ocean.vertex.shader
+
+material.simple				  = materials/modern/simple.material
+program.simple				  = programs/modern/simple.program
+shader.simple.fragment		  = programs/modern/simple.fragment.shader
+shader.simple.vertex          = programs/modern/simple.vertex.shader
+
+material.simple.solid         = materials/modern/simple.solid.material
+program.simple.solid 	      = programs/modern/simple.solid.program
+shader.simple.solid.fragment  = programs/modern/simple.solid.fragment.shader
+
+material.simple.solid_skin    = materials/modern/simple.solid_skin.material
+program.simple.solid_skin     = programs/modern/simple.solid_skin.program
+shader.simple_skin.vertex     = programs/modern/simple_skin.vertex.shader
+
+material.forward_dirlight     = materials/modern/forward_dirlight.material
+program.forward_dirlight      = programs/modern/forward_dirlight.program
+shader.forward_dirlight.fragment = programs/modern/forward_dirlight.fragment.shader
+shader.forward_dirlight.vertex = programs/modern/forward_dirlight.vertex.shader
+
+material.forward_dirlight_skin = materials/modern/forward_dirlight_skin.material
+program.forward_dirlight_skin  = programs/modern/forward_dirlight_skin.program
+shader.forward_dirlight_skin.vertex = programs/modern/forward_dirlight_skin.vertex.shader
+
+material.moon 				  = materials/modern/moon.material
+program.moon 				  = programs/modern/moon.program
+shader.moon.fragment          = programs/modern/moon.fragment.shader
+shader.moon.vertex            = programs/modern/moon.vertex.shader
+
+material.vsm.modern           = materials/modern/vsm.material
+program.vsm.modern            = programs/modern/vsm.program
+shader.vsm.modern.fragment    = programs/modern/vsm.fragment.shader
+shader.vsm.modern.vertex      = programs/modern/vsm.vertex.shader
+
+material.vsm_skin.modern           = materials/modern/vsm_skin.material
+program.vsm_skin.modern            = programs/modern/vsm_skin.program
+shader.vsm_skin.modern.vertex      = programs/modern/vsm_skin.vertex.shader
+
+
+# Materials
+material.preload              = materials/preload.txt
+material.mesh.default         = materials/mesh.default.material
+material.mesh.skin            = materials/mesh.skin.material
+material.mesh.skin_rare       = materials/mesh.skin_rare.material
+material.mesh.skin.multipass  = materials/mesh.skin.multipass.material
+material.mesh.skin_solid      = materials/mesh.skin_solid.material
+material.mesh.static          = materials/mesh.static.material
+material.mesh.static_rare     = materials/mesh.static_rare.material
+material.mesh.static.multipass = materials/mesh.static.multipass.material
+material.mesh.static_solid    = materials/mesh.static_solid.material
+material.mesh.tex0            = materials/mesh.tex0.material
+material.mesh.vegetation      = materials/mesh.vegetation.material
+material.mesh.grass           = materials/mesh.grass.material
+material.mesh.grass.multipass = materials/mesh.grass.multipass.material
+
+material.mesh.masked          = materials/mesh.masked.material
+material.mesh.masked_rare     = materials/mesh.masked_rare.material
+material.mesh.masked.multipass = materials/mesh.masked.multipass.material
+material.mesh.masked.skin     = materials/mesh.skin_masked.material
+material.mesh.masked.skin_rare = materials/mesh.skin_masked_rare.material
+material.mesh.masked.skin.multipass = materials/mesh.skin_masked.multipass.material
+
+material.terrain.bumpmap      = materials/terrain.bumpmap.material
+material.terrain.bumpmap.multipass      = materials/terrain.bumpmap.multipass.material
+material.water                = materials/water.material
+material.vsm                  = materials/vsm.material
+material.vsm_skin             = materials/vsm_skin.material
+material.vsm_alphatest        = materials/vsm_alphatest.material
+material.vsm_skin_alphatest   = materials/vsm_skin_alphatest.material

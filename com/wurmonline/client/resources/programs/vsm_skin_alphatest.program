@@ -1,0 +1,2 @@
+vertexshader shader.vsm_skin_alphatest.vertex
+pixelshader shader.vsm_alphatest.fragment

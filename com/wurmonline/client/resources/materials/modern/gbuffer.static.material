@@ -1,0 +1,2 @@
+program program.static_gbuffer
+gpuskin false

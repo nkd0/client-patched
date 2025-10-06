@@ -1,0 +1,2 @@
+vertexshader shader.ssao.vertex
+pixelshader shader.ssao.fragment

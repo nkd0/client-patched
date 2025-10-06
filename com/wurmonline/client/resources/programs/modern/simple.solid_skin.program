@@ -1,0 +1,2 @@
+vertexshader shader.simple_skin.vertex
+pixelshader shader.simple.solid.fragment

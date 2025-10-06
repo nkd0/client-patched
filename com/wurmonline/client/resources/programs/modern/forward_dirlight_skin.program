@@ -1,0 +1,2 @@
+vertexshader shader.forward_dirlight_skin.vertex
+pixelshader shader.forward_dirlight.fragment

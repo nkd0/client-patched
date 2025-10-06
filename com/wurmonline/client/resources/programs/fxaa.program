@@ -1,0 +1,2 @@
+vertexshader shader.fxaa.vertex
+pixelshader shader.fxaa.fragment

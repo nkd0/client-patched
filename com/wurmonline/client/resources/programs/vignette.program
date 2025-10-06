@@ -1,0 +1,2 @@
+vertexshader shader.vignette.vertex
+pixelshader shader.vignette.fragment

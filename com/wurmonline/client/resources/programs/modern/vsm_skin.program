@@ -1,0 +1,2 @@
+vertexshader shader.vsm_skin.modern.vertex
+pixelshader shader.vsm.modern.fragment

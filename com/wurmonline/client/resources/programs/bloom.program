@@ -1,0 +1,2 @@
+vertexshader shader.bloom.vertex
+pixelshader shader.bloom.fragment

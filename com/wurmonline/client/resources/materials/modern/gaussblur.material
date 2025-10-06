@@ -1,0 +1,2 @@
+program program.gaussBlur
+gpuskin false

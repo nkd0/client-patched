@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="234.0" prefWidth="348.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView onMouseDragged="#dragLauncher" onMousePressed="#prepareDragLauncher" pickOnBounds="true">
+         <image>
+            <Image url="@images/server_password_window.png" />
+         </image>
+      </ImageView>
+      <VBox layoutX="25.0" layoutY="72.0" minHeight="51.0" minWidth="140.0" prefHeight="97.0" prefWidth="140.0">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="IP address" textAlignment="CENTER" wrappingWidth="139.0703125" />
+            <TextField fx:id="ipAddressField" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Port" textAlignment="CENTER" wrappingWidth="139.13671875" />
+            <TextField fx:id="portField" />
+         </children>
+      </VBox>
+      <VBox layoutX="185.0" layoutY="72.0" minHeight="51.0" minWidth="140.0" prefHeight="51.0" prefWidth="140.0">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Password" textAlignment="CENTER" wrappingWidth="140.951171875" />
+            <PasswordField fx:id="passwordField" />
+         </children>
+      </VBox>
+      <Button layoutX="48.0" layoutY="171.0" mnemonicParsing="false" onAction="#cancelButtonClicked" prefHeight="25.0" prefWidth="95.0" styleClass="RefreshButton" text="Cancel" />
+      <Button layoutX="196.0" layoutY="171.0" mnemonicParsing="false" onAction="#connectToIpButtonClicked" prefHeight="25.0" prefWidth="119.0" styleClass="RefreshButton" text="Connect to IP" />
+      <Text layoutX="12.0" layoutY="60.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Connect by IP" textAlignment="CENTER" wrappingWidth="324.13671875">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Text>
+      <Text fx:id="warningText" fill="RED" layoutX="24.0" layoutY="167.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="300.13671875" />
+   </children>
+</Pane>

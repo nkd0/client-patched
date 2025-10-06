@@ -1,0 +1,2 @@
+vertexshader shader.blur.vertex
+pixelshader shader.blur.fragment

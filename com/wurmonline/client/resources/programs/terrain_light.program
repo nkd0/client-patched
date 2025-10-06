@@ -1,0 +1,2 @@
+vertexshader shader.terrain_light.vertex
+pixelshader shader.terrain_light.fragment

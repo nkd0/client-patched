@@ -1,0 +1,2 @@
+vertexshader shader.mask_gbuffer.vertex
+pixelshader shader.mask_gbuffer.fragment

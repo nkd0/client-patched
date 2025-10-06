@@ -1,0 +1,2 @@
+program program.grass_light.multipass
+gpuskin false

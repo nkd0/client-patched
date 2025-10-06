@@ -1,0 +1,2 @@
+vertexshader shader.terrain_gbuffer.vertex
+pixelshader shader.terrain_gbuffer.fragment

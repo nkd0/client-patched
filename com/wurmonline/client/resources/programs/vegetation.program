@@ -1,0 +1,2 @@
+vertexshader shader.vegetation.vertex
+pixelshader shader.tex0+col.fragment

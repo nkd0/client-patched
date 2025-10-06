@@ -1,0 +1,2 @@
+vertexshader shader.skinColor.vertex
+pixelshader shader.skinColor.fragment

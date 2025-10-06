@@ -1,0 +1,2 @@
+program program.skin_mask_gbuffer
+gpuskin true

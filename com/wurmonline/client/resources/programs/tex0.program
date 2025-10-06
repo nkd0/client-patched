@@ -1,0 +1,2 @@
+vertexshader shader.tex0.vertex
+pixelshader shader.tex0.fragment

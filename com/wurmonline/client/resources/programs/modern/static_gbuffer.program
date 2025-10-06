@@ -1,0 +1,2 @@
+vertexshader shader.static_gbuffer.vertex
+pixelshader shader.static_gbuffer.fragment

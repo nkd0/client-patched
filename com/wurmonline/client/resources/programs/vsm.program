@@ -1,0 +1,2 @@
+vertexshader shader.vsm.vertex
+pixelshader shader.vsm.fragment

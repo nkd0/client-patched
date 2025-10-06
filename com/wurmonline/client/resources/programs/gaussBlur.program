@@ -1,0 +1,2 @@
+vertexshader shader.gaussBlur.vertex
+pixelshader shader.gaussBlur.fragment

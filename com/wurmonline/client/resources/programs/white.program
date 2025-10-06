@@ -1,0 +1,2 @@
+vertexshader shader.white.vertex
+pixelshader shader.white.fragment
